@@ -1,0 +1,6 @@
+SERVER_URL=https://auth.debug.mm.spatialhub.cz/auth/
+CLIENT_ID=web
+REALM_NAME=harvestor
+MONGO_CONNECTION=
+MONGO_DATABASE=harvestorDB
+APP_SECRET=
